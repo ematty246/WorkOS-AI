@@ -1022,7 +1022,7 @@ The following items are **planned or possible improvements. None of them are imp
 | Hackathon | Wispr Flow Build for Bharat Hackathon (Theme: Livelihoods and Small Businesses) |
 | GitHub repository | https://github.com/ematty246/WorkOS-AI |
 | Live application | https://workos-ai-fawn.vercel.app |
-| Demo video | https://youtu.be/UHLv57HE7Jk |
+| Demo video | https://www.youtube.com/watch?v=iY3I9QeyzMo |
 | Pitch deck | https://github.com/ematty246/WorkOS-AI/blob/main/WorkOS-AI_PitchDeck.pdf |
 | License | No license file is included in the repository |
 
