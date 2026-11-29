@@ -195,8 +195,8 @@ Both demo accounts belong to the same fictional organization, **WorkOS Demo Serv
 
 | Role | Email | Password | Hosted login | Local Docker login |
 | --- | --- | --- | --- | --- |
-| **Business owner** | `TO_BE_PROVIDED_OWNER_EMAIL` | `TO_BE_PROVIDED_OWNER_PASSWORD` | [workos-ai-fawn.vercel.app/owner/login](https://workos-ai-fawn.vercel.app/owner/login) | `http://localhost:5173/owner/login` |
-| **Customer** | `TO_BE_PROVIDED_CUSTOMER_EMAIL` | `TO_BE_PROVIDED_CUSTOMER_PASSWORD` | [workos-ai-fawn.vercel.app/customer/login](https://workos-ai-fawn.vercel.app/customer/login) | `http://localhost:5173/customer/login` |
+| **Business owner** | `ematty2006@gmail.com` | `abc@1234` | [workos-ai-fawn.vercel.app/owner/login](https://workos-ai-fawn.vercel.app/owner/login) | `http://localhost:5173/owner/login` |
+| **Customer** | `j33263340@gmail.com` | `def@1234` | [workos-ai-fawn.vercel.app/customer/login](https://workos-ai-fawn.vercel.app/customer/login) | `http://localhost:5173/customer/login` |
 
 **Recommended setup:** open the owner portal in a normal browser window and the customer portal in a separate **private / incognito window**. This keeps the two sign-ins independent and lets you watch changes appear in both portals side by side.
 
