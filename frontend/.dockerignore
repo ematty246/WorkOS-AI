@@ -1,5 +1,8 @@
 node_modules
 dist
-.env*
+.vercel
 .git
-
+.env
+.env.*
+!.env.example
+*.log
