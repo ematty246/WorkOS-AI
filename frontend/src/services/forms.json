@@ -1,0 +1,571 @@
+{
+  "organizations": {
+    "name": {
+      "type": "text",
+      "not_null": true,
+      "optional": false
+    },
+    "business_type": {
+      "type": "text",
+      "not_null": true,
+      "optional": true
+    },
+    "email": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "phone": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "address": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "city": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "state": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "country": {
+      "type": "text",
+      "not_null": true,
+      "optional": true
+    },
+    "currency": {
+      "type": "text",
+      "not_null": true,
+      "optional": true
+    },
+    "timezone": {
+      "type": "text",
+      "not_null": true,
+      "optional": true
+    },
+    "preferred_language": {
+      "type": "text",
+      "not_null": true,
+      "optional": true
+    },
+    "logo_url": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    }
+  },
+  "customers": {
+    "full_name": {
+      "type": "text",
+      "not_null": true,
+      "optional": false
+    },
+    "phone": {
+      "type": "text",
+      "not_null": true,
+      "optional": false
+    },
+    "company_name": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "email": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "alternate_phone": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "address": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "city": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "state": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "postal_code": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "country": {
+      "type": "text",
+      "not_null": true,
+      "optional": true
+    },
+    "preferred_language": {
+      "type": "text",
+      "not_null": true,
+      "optional": true
+    },
+    "customer_type": {
+      "type": "text",
+      "not_null": true,
+      "optional": true,
+      "choices": [
+        "individual",
+        "business"
+      ]
+    },
+    "notes": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "is_active": {
+      "type": "boolean",
+      "not_null": true,
+      "optional": true
+    }
+  },
+  "employees": {
+    "full_name": {
+      "type": "text",
+      "not_null": true,
+      "optional": false
+    },
+    "phone": {
+      "type": "text",
+      "not_null": true,
+      "optional": false
+    },
+    "email": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "role": {
+      "type": "text",
+      "not_null": true,
+      "optional": true
+    },
+    "avatar_url": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "availability_status": {
+      "type": "text",
+      "not_null": true,
+      "optional": true,
+      "choices": [
+        "available",
+        "busy",
+        "offline",
+        "on_leave"
+      ]
+    },
+    "employment_type": {
+      "type": "text",
+      "not_null": true,
+      "optional": true,
+      "choices": [
+        "full_time",
+        "part_time",
+        "contract"
+      ]
+    },
+    "joining_date": {
+      "type": "date",
+      "not_null": false,
+      "optional": true
+    },
+    "hourly_rate": {
+      "type": "numeric(12,2)",
+      "not_null": true,
+      "optional": true
+    },
+    "preferred_language": {
+      "type": "text",
+      "not_null": true,
+      "optional": true
+    },
+    "is_active": {
+      "type": "boolean",
+      "not_null": true,
+      "optional": true
+    }
+  },
+  "skills": {
+    "name": {
+      "type": "text",
+      "not_null": true,
+      "optional": false
+    },
+    "description": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    }
+  },
+  "employee_skills": {
+    "skill_id": {
+      "type": "uuid",
+      "not_null": true,
+      "optional": false
+    },
+    "proficiency_level": {
+      "type": "text",
+      "not_null": true,
+      "optional": true,
+      "choices": [
+        "beginner",
+        "intermediate",
+        "advanced",
+        "expert"
+      ]
+    },
+    "years_of_experience": {
+      "type": "numeric(4,1)",
+      "not_null": true,
+      "optional": true
+    }
+  },
+  "service_categories": {
+    "name": {
+      "type": "text",
+      "not_null": true,
+      "optional": false
+    },
+    "description": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "icon": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "is_active": {
+      "type": "boolean",
+      "not_null": true,
+      "optional": true
+    }
+  },
+  "services": {
+    "name": {
+      "type": "text",
+      "not_null": true,
+      "optional": false
+    },
+    "category_id": {
+      "type": "uuid",
+      "not_null": true,
+      "optional": false
+    },
+    "required_skill_id": {
+      "type": "uuid",
+      "not_null": false,
+      "optional": true
+    },
+    "description": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "base_price": {
+      "type": "numeric(12,2)",
+      "not_null": true,
+      "optional": true
+    },
+    "estimated_duration_minutes": {
+      "type": "integer",
+      "not_null": true,
+      "optional": true
+    },
+    "tax_percentage": {
+      "type": "numeric(5,2)",
+      "not_null": true,
+      "optional": true
+    },
+    "is_active": {
+      "type": "boolean",
+      "not_null": true,
+      "optional": true
+    }
+  },
+  "inventory": {
+    "name": {
+      "type": "text",
+      "not_null": true,
+      "optional": false
+    },
+    "description": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "category": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "unit": {
+      "type": "text",
+      "not_null": true,
+      "optional": true
+    },
+    "minimum_stock": {
+      "type": "numeric(12,3)",
+      "not_null": true,
+      "optional": true
+    },
+    "purchase_price": {
+      "type": "numeric(12,2)",
+      "not_null": true,
+      "optional": true
+    },
+    "selling_price": {
+      "type": "numeric(12,2)",
+      "not_null": true,
+      "optional": true
+    },
+    "supplier_name": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "supplier_phone": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "storage_location": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "is_active": {
+      "type": "boolean",
+      "not_null": true,
+      "optional": true
+    }
+  },
+  "service_materials": {
+    "inventory_id": {
+      "type": "uuid",
+      "not_null": true,
+      "optional": false
+    },
+    "required_quantity": {
+      "type": "numeric(12,3)",
+      "not_null": true,
+      "optional": true
+    },
+    "is_optional": {
+      "type": "boolean",
+      "not_null": true,
+      "optional": true
+    }
+  },
+  "jobs": {
+    "customer_id": {
+      "type": "uuid",
+      "not_null": true,
+      "optional": false
+    },
+    "service_id": {
+      "type": "uuid",
+      "not_null": true,
+      "optional": false
+    },
+    "title": {
+      "type": "text",
+      "not_null": true,
+      "optional": false
+    },
+    "description": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "priority": {
+      "type": "text",
+      "not_null": true,
+      "optional": true,
+      "choices": [
+        "low",
+        "normal",
+        "high",
+        "urgent"
+      ]
+    },
+    "service_address": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "city": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "postal_code": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "preferred_start_at": {
+      "type": "timestamp with time zone",
+      "not_null": false,
+      "optional": true
+    },
+    "requested_at": {
+      "type": "timestamp with time zone",
+      "not_null": true,
+      "optional": true
+    },
+    "estimated_duration_minutes": {
+      "type": "integer",
+      "not_null": false,
+      "optional": true
+    },
+    "estimated_amount": {
+      "type": "numeric(12,2)",
+      "not_null": true,
+      "optional": true
+    },
+    "customer_notes": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "internal_notes": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    }
+  },
+  "job_updates": {
+    "message": {
+      "type": "text",
+      "not_null": true,
+      "optional": false
+    },
+    "employee_id": {
+      "type": "uuid",
+      "not_null": false,
+      "optional": true
+    },
+    "progress_percentage": {
+      "type": "integer",
+      "not_null": false,
+      "optional": true
+    }
+  },
+  "job_assignments": {
+    "employee_id": {
+      "type": "uuid",
+      "not_null": true,
+      "optional": false
+    },
+    "assignment_role": {
+      "type": "text",
+      "not_null": true,
+      "optional": true,
+      "choices": [
+        "primary",
+        "assistant",
+        "supervisor"
+      ]
+    },
+    "notes": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    }
+  },
+  "job_materials": {
+    "inventory_id": {
+      "type": "uuid",
+      "not_null": true,
+      "optional": false
+    },
+    "quantity_required": {
+      "type": "numeric(12,3)",
+      "not_null": true,
+      "optional": false
+    },
+    "notes": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    }
+  },
+  "appointments": {
+    "job_id": {
+      "type": "uuid",
+      "not_null": true,
+      "optional": false
+    },
+    "employee_id": {
+      "type": "uuid",
+      "not_null": false,
+      "optional": true
+    },
+    "title": {
+      "type": "text",
+      "not_null": true,
+      "optional": false
+    },
+    "scheduled_start": {
+      "type": "timestamp with time zone",
+      "not_null": true,
+      "optional": false
+    },
+    "scheduled_end": {
+      "type": "timestamp with time zone",
+      "not_null": true,
+      "optional": false
+    },
+    "status": {
+      "type": "text",
+      "not_null": true,
+      "optional": true,
+      "choices": [
+        "proposed",
+        "scheduled",
+        "confirmed",
+        "in_progress",
+        "completed",
+        "cancelled",
+        "rescheduled"
+      ]
+    },
+    "location": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "notes": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    },
+    "reschedule_reason": {
+      "type": "text",
+      "not_null": false,
+      "optional": true
+    }
+  }
+}

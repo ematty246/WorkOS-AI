@@ -1,0 +1,10 @@
+FROM node:24-alpine
+WORKDIR /app
+COPY package*.json ./
+RUN npm ci
+COPY . .
+ARG VITE_API_BASE_URL
+ARG VITE_SUPABASE_URL
+ARG VITE_SUPABASE_ANON_KEY
+RUN npm run build
+CMD ["npm","run","preview","--","--host","0.0.0.0","--port","5173","--strictPort"]
