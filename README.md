@@ -1022,9 +1022,8 @@ The following items are **planned or possible improvements. None of them are imp
 | Hackathon | Wispr Flow Build for Bharat Hackathon (Theme: Livelihoods and Small Businesses) |
 | GitHub repository | https://github.com/ematty246/WorkOS-AI |
 | Live application | https://workos-ai-fawn.vercel.app |
-| Demo video | `TO_BE_PROVIDED_DEMO_VIDEO_URL` |
-| Pitch deck | `TO_BE_PROVIDED_PITCH_DECK_URL` |
-| Author / team | `TO_BE_PROVIDED_AUTHOR_OR_TEAM_INFORMATION` |
+| Demo video | https://youtu.be/UHLv57HE7Jk |
+| Pitch deck | https://github.com/ematty246/WorkOS-AI/blob/main/WorkOS-AI_PitchDeck.pdf |
 | License | No license file is included in the repository |
 
 **Acknowledgements.** WorkOS AI builds on Wispr Flow for voice dictation, Puter.js for in-browser AI access, Supabase for authentication and PostgreSQL, FastAPI, React, Vite and Tailwind CSS, and Vercel for hosting.
